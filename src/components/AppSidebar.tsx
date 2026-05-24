@@ -1,12 +1,11 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { LayoutDashboard, GitBranch, Building2, Leaf, Zap } from "lucide-react";
+import { LayoutDashboard, GitBranch, Building2, Zap } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const items = [
   { to: "/", label: "Dashboard Executivo", icon: LayoutDashboard },
   { to: "/fluxo", label: "Linha do Tempo", icon: GitBranch },
   { to: "/setores", label: "Painel de Setores", icon: Building2 },
-  { to: "/ods8", label: "Relatório ODS 8", icon: Leaf },
 ] as const;
 
 export function AppSidebar() {

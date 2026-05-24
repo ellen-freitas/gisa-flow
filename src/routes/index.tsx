@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Activity, AlertTriangle, Gauge, Timer, TrendingUp, TrendingDown,
-  Sparkles, Leaf, ArrowUpRight, Filter,
+  Sparkles, ArrowUpRight, Filter,
 } from "lucide-react";
 import {
   ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip,
@@ -48,7 +48,7 @@ function Dashboard() {
       <PageHeader
         eyebrow="Visão Executiva"
         title="Dashboard de Eficiência Operacional"
-        description="Monitoramento em tempo real dos processos críticos, gargalos e indicadores de produtividade alinhados à ODS 8."
+        description="Monitoramento em tempo real das atividades em andamento, processos críticos e gargalos operacionais da empresa."
         actions={
           <>
             <Button variant="outline" className="gap-2 h-10"><Filter className="h-4 w-4" /> Filtros</Button>
@@ -115,8 +115,8 @@ function Dashboard() {
                 </div>
                 <span className="text-sm font-semibold">Insights de IA</span>
               </div>
-              <Badge className="bg-white/10 text-white border-white/20 hover:bg-white/15 gap-1 text-[10px]">
-                <Leaf className="h-3 w-3" /> ODS 8
+              <Badge className="bg-white/10 text-white border-white/20 hover:bg-white/15 text-[10px]">
+                Tempo real
               </Badge>
             </div>
 

@@ -10,18 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SetoresRouteImport } from './routes/setores'
-import { Route as Ods8RouteImport } from './routes/ods8'
 import { Route as FluxoRouteImport } from './routes/fluxo'
 import { Route as IndexRouteImport } from './routes/index'
 
 const SetoresRoute = SetoresRouteImport.update({
   id: '/setores',
   path: '/setores',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const Ods8Route = Ods8RouteImport.update({
-  id: '/ods8',
-  path: '/ods8',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FluxoRoute = FluxoRouteImport.update({
@@ -38,34 +32,30 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/fluxo': typeof FluxoRoute
-  '/ods8': typeof Ods8Route
   '/setores': typeof SetoresRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/fluxo': typeof FluxoRoute
-  '/ods8': typeof Ods8Route
   '/setores': typeof SetoresRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/fluxo': typeof FluxoRoute
-  '/ods8': typeof Ods8Route
   '/setores': typeof SetoresRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/fluxo' | '/ods8' | '/setores'
+  fullPaths: '/' | '/fluxo' | '/setores'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/fluxo' | '/ods8' | '/setores'
-  id: '__root__' | '/' | '/fluxo' | '/ods8' | '/setores'
+  to: '/' | '/fluxo' | '/setores'
+  id: '__root__' | '/' | '/fluxo' | '/setores'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   FluxoRoute: typeof FluxoRoute
-  Ods8Route: typeof Ods8Route
   SetoresRoute: typeof SetoresRoute
 }
 
@@ -76,13 +66,6 @@ declare module '@tanstack/react-router' {
       path: '/setores'
       fullPath: '/setores'
       preLoaderRoute: typeof SetoresRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ods8': {
-      id: '/ods8'
-      path: '/ods8'
-      fullPath: '/ods8'
-      preLoaderRoute: typeof Ods8RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fluxo': {
@@ -105,7 +88,6 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   FluxoRoute: FluxoRoute,
-  Ods8Route: Ods8Route,
   SetoresRoute: SetoresRoute,
 }
 export const routeTree = rootRouteImport
