@@ -46,7 +46,7 @@ function SetoresPage() {
               Suprimentos está 22% acima do limite saudável. Sugerimos redistribuir 18 demandas para Operações e Comercial.
             </p>
           </div>
-          <Button className="bg-critical hover:bg-critical/90 text-critical-foreground h-9">Ver sugestão de IA</Button>
+
         </div>
       </Card>
 
