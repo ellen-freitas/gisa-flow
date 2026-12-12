@@ -1,70 +1,37 @@
-# GisaFlow Operations Hub
+# 🤖 GisaFlow
 
-Crie uma aplicação web corporativa de alto padrão chamada "GisaFlow" (Plataforma Inteligente de Gestão de Eficiência e Gargalos Operacionais). O design deve ser focado no ambiente executivo de uma grande empresa do setor de energia: use um fundo majoritariamente branco e cinza bem claro (Light Mode), com tipografia e componentes em azul corporativo (Navy/Slate Blue) para passar seriedade, e utilize detalhes pontuais em rosa/pink exclusivo para destacar alertas críticos, botões de ação principais e KPIs de urgência.
+**Plataforma web baseada em Inteligência Artificial para gestão de eficiência operacional e identificação de gargalos em processos.**
 
-A plataforma deve integrar visualmente os objetivos da ODS 8 (Trabalho Decente e Crescimento Econômico), transformando eficiência operacional em valor humano e produtividade.
+## 🔎 Visão geral
 
-Estruture a aplicação com as seguintes páginas e componentes:
+Em operações com várias áreas, uma demanda passa por diferentes equipes até ser concluída. Sem uma visão única, fica difícil saber onde ela está, há quanto tempo está parada e quem está sobrecarregado.
 
-1. LAYOUT E NAVEGAÇÃO CORPORATIVA:
+O GisaFlow centraliza o acompanhamento desses processos e apresenta indicadores que ajudam a gestão a priorizar demandas e distribuir melhor o trabalho.
 
-- Sidebar lateral fixa com fundo azul corporativo ou branco texturizado, contendo os links: Dashboard Executivo, Linha do Tempo (Fluxo de Processos), Painel de Setores e Relatório ODS 8 (Impacto e Produtividade).
+<img width="1485" height="812" alt="image" src="https://github.com/user-attachments/assets/e246d1b6-7156-43a5-af69-d18c93b6eaf6" />
 
-- Barra superior limpa com campo de busca global, central de notificações de gargalos e a foto de perfil do usuário.
 
-2. TELAS PRINCIPAIS:
+## ⚙️ Funcionalidades
 
-A. Dashboard Executivo (Foco em Alta Performance):
+| Módulo | O que oferece |
+|---|---|
+| **📈 Dashboard Executivo** | Demandas em fluxo, processos retidos, produtividade, aderência ao SLA e tempo médio de conclusão |
+| **🕒 Linha do Tempo** | Acompanhamento de cada processo entre as áreas, com destaque para o ponto de retenção |
+| **🏢 Painel de Setores** | Visão da carga de trabalho por departamento e das áreas acima da capacidade |
+| **📋 Relatório de Impacto** | Evolução da eficiência, das horas extras e do desenvolvimento dos times |
 
-- Cards de Métricas Principais: "Demandas em Fluxo", "Processos Retidos (Gargalos)" com indicador rosa, "Índice de Produtividade Global (%)" e "Aderência ao SLA".
+**🧠 Insights de IA:** painel com análises automáticas sobre gargalos e carga de trabalho.
 
-- Painel "Insights de IA - ODS 8": Um container elegante com um selo discreto da ODS 8, mostrando análises automáticas como: "A otimização do setor de Engenharia reduziu a sobrecarga de trabalho em 14% esta semana, promovendo um ambiente mais produtivo."
+Recursos de apoio: abertura de novos fluxos, filtros por criticidade, setor e tempo de atraso, busca global e notificações de gargalos.
 
-- Gráfico de Linhas ou Barras: Mostrando o tempo médio que cada processo leva para ser concluído.
+## 🔄 Como funciona
 
-B. Linha do Tempo de Processos (Tracking):
+1. **Registro:** a demanda entra na plataforma como um novo fluxo.
+2. **Acompanhamento:** cada passagem entre áreas aparece na linha do tempo.
+3. **Identificação:** processos parados são sinalizados como gargalos.
+4. **Análise:** indicadores e carga por setor mostram onde agir.
+5. **Decisão:** a gestão prioriza demandas e redistribui o trabalho.
 
-- Uma tabela rica e profissional que lista os projetos e solicitações da empresa.
+## 🗄️ Modelo de dados
+<img width="1568" height="760" alt="image" src="https://github.com/user-attachments/assets/3bae87e8-076d-47c2-85cf-3e365c0d20de" />
 
-- Ao selecionar um item, exiba um componente visual de "Gantt" ou "Stepper" (passo a passo) mostrando o caminho do processo entre as áreas, destacando em rosa exatamente onde a bola está parada e há quanto tempo.
-
-C. Painel de Setores (Visão Gerencial):
-
-- Divisão das demandas por departamentos da empresa de energia (Ex: Engenharia, Operações, Comercial, Suprimentos).
-
-- Permita visualizar quais setores estão operando acima da capacidade para apoiar a redistribuição justa de trabalho (evitando sobrecarga, alinhado à ODS 8).
-
-D. Relatório de Impacto ODS 8:
-
-- Uma tela exclusiva com gráficos de pizza ou barras que mostram o crescimento da eficiência da empresa, redução de horas extras por estresse de processos travados e evolução do desenvolvimento profissional dos times.
-
-3. COMPONENTES E INTERAÇÕES:
-
-- Use componentes modernos e refinados (estilo shadcn/ui).
-
-- Inclua um botão de destaque "Iniciar Novo Fluxo".
-
-- Adicione filtros avançados por criticidade, setor e tempo de atraso.
-
-This project was built with [Lovable](https://lovable.dev).
-
-**Live app**: https://gisa-flow-pulse.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/aaa70a6b-2bac-4e19-8f8f-abed47b9f3de).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
