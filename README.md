@@ -1,8 +1,8 @@
-# 🤖 GisaFlow
+#  GisaFlow
 
 **Plataforma web baseada em Inteligência Artificial para gestão de eficiência operacional e identificação de gargalos em processos.**
 
-## 🔎 Visão geral
+## 📈🖥️ Visão geral
 
 Em operações com várias áreas, uma demanda passa por diferentes equipes até ser concluída. Sem uma visão única, fica difícil saber onde ela está, há quanto tempo está parada e quem está sobrecarregado.
 
