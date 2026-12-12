@@ -14,9 +14,9 @@ import {
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
-    { title: "Dashboard | Eficiência Operacional" },
+    { title: "Dashboard - Eficiência Operacional" },
     { name: "description", content: "GisaFlow: monitoramento das atividades em andamento, processos críticos e gargalos operacionais da empresa." },
-    { property: "og:title", content: "Dashboard | Eficiência Operacional" },
+    { property: "og:title", content: "Dashboard - Eficiência Operacional" },
     { property: "og:description", content: "GisaFlow: monitoramento das atividades em andamento, processos críticos e gargalos operacionais da empresa." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
@@ -54,7 +54,7 @@ function Dashboard() {
     <>
       <PageHeader
         eyebrow="Visão Executiva"
-        title="Dashboard | Eficiência Operacional"
+        title="Dashboard - Eficiência Operacional"
         description="Monitoramento em tempo real das atividades em andamento, processos críticos e gargalos operacionais da empresa."
         actions={
           <>
