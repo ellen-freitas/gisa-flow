@@ -131,7 +131,7 @@ function Dashboard() {
               <div className="rounded-xl bg-white/5 backdrop-blur p-4 border border-white/10">
                 <p className="text-[11px] uppercase tracking-wider text-white/60 mb-1.5">Impacto humano</p>
                 <p className="text-sm leading-relaxed">
-                  A otimização do setor de <strong>Engenharia</strong> reduziu a sobrecarga de trabalho em <span className="text-critical-soft font-semibold">14%</span> esta semana, promovendo um ambiente mais produtivo.
+                  A otimização do setor de <strong>engenharia</strong> reduziu a sobrecarga de trabalho em <span className="text-critical-soft font-semibold">14%</span> esta semana, promovendo um ambiente mais produtivo.
                 </p>
               </div>
               <div className="rounded-xl bg-white/5 backdrop-blur p-4 border border-white/10">
