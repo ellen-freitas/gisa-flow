@@ -35,4 +35,5 @@ O GisaFlow centraliza a gestão e o acompanhamento dos fluxos operacionais, prop
 
 Estrutura de dados responsável pela organização e integração das informações operacionais, permitindo o acompanhamento dos processos, a consolidação de indicadores e a geração de análises gerenciais.
 
-<img width="1568" height="760" alt="image" src="https://github.com/user-attachments/assets/3bae87e8-076d-47c2-85cf-3e365c0d20de" />
+<img width="1568" height="760" alt="image" src="https://github.com/user-attachments/assets/dacb00c2-9a22-46d4-adec-f4d3bf83ac55" />
+
