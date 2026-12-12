@@ -161,7 +161,7 @@ function Dashboard() {
             <Tooltip contentStyle={{ borderRadius: 8, border: "1px solid oklch(0.92 0.01 250)", fontSize: 12 }} />
             <Legend wrapperStyle={{ fontSize: 12, paddingTop: 12 }} />
             <Line type="monotone" dataKey="concluidos" stroke="oklch(0.32 0.08 260)" strokeWidth={2.5} dot={{ r: 4 }} name="Concluídos" />
-            <Line type="monotone" dataKey="gargalos" stroke="oklch(0.65 0.22 0)" strokeWidth={2.5} dot={{ r: 4 }} name="Gargalos" />
+            <Line type="monotone" dataKey="gargalos" stroke="var(--critical)" strokeWidth={2.5} dot={{ r: 4 }} name="Gargalos" />
           </LineChart>
         </ResponsiveContainer>
       </Card>

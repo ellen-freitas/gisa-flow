@@ -78,10 +78,10 @@
   --accent: oklch(0.94 0.015 255);
   --accent-foreground: oklch(0.28 0.06 260);
 
-  /* Critical pink */
-  --critical: oklch(0.65 0.22 0);
-  --critical-foreground: oklch(0.99 0 0);
-  --critical-soft: oklch(0.95 0.05 0);
+  /* Light-blue highlights */
+  --critical: oklch(0.72 0.13 240);
+  --critical-foreground: var(--navy);
+  --critical-soft: oklch(0.95 0.035 240);
 
   --success: oklch(0.65 0.15 160);
   --warning: oklch(0.78 0.15 75);
@@ -94,7 +94,7 @@
 
   --chart-1: oklch(0.32 0.08 260);
   --chart-2: oklch(0.55 0.12 260);
-  --chart-3: oklch(0.65 0.22 0);
+  --chart-3: var(--critical);
   --chart-4: oklch(0.65 0.15 160);
   --chart-5: oklch(0.78 0.15 75);
 
