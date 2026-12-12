@@ -59,10 +59,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "GisaFlow — Gestão Inteligente de eficiência operacional" },
+      { title: "GisaFlow - Gestão Inteligente de eficiência operacional" },
       { name: "description", content: "Plataforma executiva de gestão de gargalos, produtividade e impactos." },
-      { property: "og:title", content: "GisaFlow — Gestão Inteligente de eficiência operacional" },
-      { name: "twitter:title", content: "GisaFlow — Gestão Inteligente de eficiência operacional" },
+      { property: "og:title", content: "GisaFlow - Gestão Inteligente de eficiência operacional" },
+      { name: "twitter:title", content: "GisaFlow - Gestão Inteligente de eficiência operacional" },
       { property: "og:description", content: "Plataforma executiva de gestão de gargalos, produtividade e impactos." },
       { name: "twitter:description", content: "Plataforma executiva de gestão de gargalos, produtividade e impactos." },
       { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/435f2fec-02d6-4943-afbd-e01e6e5451bb" },

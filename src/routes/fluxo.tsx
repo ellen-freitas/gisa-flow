@@ -10,7 +10,14 @@ import { Filter, Search, AlertTriangle, CheckCircle2, Clock, ArrowRight } from "
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/fluxo")({
-  head: () => ({ meta: [{ title: "Linha do Tempo de Processos · GisaFlow" }] }),
+  head: () => ({ meta: [
+    { title: "Linha do Tempo de Processos · GisaFlow" },
+    { name: "description", content: "Acompanhe as etapas, os responsáveis e os gargalos de cada processo no GisaFlow." },
+    { property: "og:title", content: "Linha do Tempo de Processos · GisaFlow" },
+    { property: "og:description", content: "Acompanhe as etapas, os responsáveis e os gargalos de cada processo no GisaFlow." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: FluxoPage,
 });
 
@@ -18,7 +25,7 @@ type Status = "ok" | "atencao" | "critico";
 
 const processos = [
   {
-    id: "PRC-2041", titulo: "Manutenção preventiva — Subestação Leste",
+    id: "PRC-2041", titulo: "Manutenção preventiva - Subestação Leste",
     setor: "Operações", responsavel: "Carlos Menezes", criticidade: "Alta",
     progresso: 60, status: "critico" as Status, paradoEm: "Suprimentos", diasParado: 6,
     steps: [
@@ -38,7 +45,7 @@ const processos = [
     ],
   },
   {
-    id: "PRC-2032", titulo: "Expansão rede MT — Bairro Industrial",
+    id: "PRC-2032", titulo: "Expansão rede MT - Bairro Industrial",
     setor: "Engenharia", responsavel: "Pedro Vilanova", criticidade: "Média",
     progresso: 78, status: "atencao" as Status, paradoEm: "Comercial", diasParado: 2,
     steps: [
@@ -50,7 +57,7 @@ const processos = [
   {
     id: "PRC-2028", titulo: "Auditoria de eficiência energética Q3",
     setor: "Operações", responsavel: "Marina Lopes", criticidade: "Baixa",
-    progresso: 92, status: "ok" as Status, paradoEm: "—", diasParado: 0,
+    progresso: 92, status: "ok" as Status, paradoEm: "-", diasParado: 0,
     steps: [
       { name: "Coleta", status: "done" }, { name: "Análise", status: "done" },
       { name: "Revisão", status: "done" }, { name: "Relatório", status: "done" },
@@ -58,7 +65,7 @@ const processos = [
     ],
   },
   {
-    id: "PRC-2025", titulo: "Implantação SCADA — Filial Norte",
+    id: "PRC-2025", titulo: "Implantação SCADA - Filial Norte",
     setor: "Engenharia", responsavel: "João Beltrão", criticidade: "Alta",
     progresso: 45, status: "atencao" as Status, paradoEm: "Suprimentos", diasParado: 4,
     steps: [

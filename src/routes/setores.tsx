@@ -7,7 +7,14 @@ import { Users, AlertTriangle, TrendingUp, Wrench, ShoppingCart, Briefcase, Zap,
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/setores")({
-  head: () => ({ meta: [{ title: "Painel de Setores · GisaFlow" }] }),
+  head: () => ({ meta: [
+    { title: "Painel de Setores · GisaFlow" },
+    { name: "description", content: "Acompanhe demandas, capacidade operacional e oportunidades de redistribuição por setor no GisaFlow." },
+    { property: "og:title", content: "Painel de Setores · GisaFlow" },
+    { property: "og:description", content: "Acompanhe demandas, capacidade operacional e oportunidades de redistribuição por setor no GisaFlow." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: SetoresPage,
 });
 
@@ -30,7 +37,7 @@ function SetoresPage() {
       <PageHeader
         eyebrow="Visão Gerencial"
         title="Painel de Setores"
-        description="Distribuição de demandas e capacidade operacional por área. Identifique sobrecargas e redistribua trabalho de forma justa — alinhado à ODS 8."
+        description="Distribuição de demandas e capacidade operacional por área. Identifique sobrecargas e redistribua trabalho de forma justa - alinhado à ODS 8."
         actions={<Button variant="outline" className="h-10 gap-2"><Filter className="h-4 w-4" /> Período</Button>}
       />
 

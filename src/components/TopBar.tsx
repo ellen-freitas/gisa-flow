@@ -18,7 +18,7 @@ const gargalos = [
   },
   {
     setor: "Operações",
-    descricao: "Pico de demanda — 95% da capacidade",
+    descricao: "Pico de demanda - 95% da capacidade",
     tempo: "2d",
     nivel: "atencao",
   },

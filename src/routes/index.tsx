@@ -28,7 +28,7 @@ const kpis = [
   { label: "Demandas em Fluxo", value: "1.284", delta: "+8,2%", trend: "up", icon: Activity, tone: "navy" },
   { label: "Processos Retidos (Gargalos)", value: "47", delta: "+12 esta semana", trend: "up", icon: AlertTriangle, tone: "critical" },
   { label: "Índice de Produtividade Global", value: "87,4%", delta: "+3,1%", trend: "up", icon: Gauge, tone: "navy" },
-  { label: "Aderência ao SLA", value: "92,6%", delta: "−1,4%", trend: "down", icon: Timer, tone: "navy" },
+  { label: "Aderência ao SLA", value: "92,6%", delta: "-1,4%", trend: "down", icon: Timer, tone: "navy" },
 ];
 
 const cycleData = [
