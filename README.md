@@ -1,37 +1,38 @@
-#  GisaFlow 
+# GisaFlow
 
-**Plataforma web baseada em Inteligência Artificial para gestão de eficiência operacional e identificação de gargalos em processos.**
+**Plataforma web baseada em Inteligência Artificial para gestão de processos, monitoramento da eficiência operacional e identificação de gargalos.**
 
 ## 🗂️ Visão geral
 
-Em operações com várias áreas, uma demanda passa por diferentes equipes até ser concluída. Sem uma visão única, fica difícil saber onde ela está, há quanto tempo está parada e quem está sobrecarregado.
+Em ambientes corporativos com múltiplas áreas e etapas operacionais, o fluxo de demandas exige acompanhamento contínuo para garantir previsibilidade, eficiência e cumprimento de prazos. A ausência de uma visão integrada dificulta o monitoramento dos processos, a identificação de pontos de retenção e a distribuição equilibrada da carga de trabalho entre as equipes.
 
-O GisaFlow centraliza o acompanhamento desses processos e apresenta indicadores que ajudam a gestão a priorizar demandas e distribuir melhor o trabalho.
+O GisaFlow centraliza a gestão e o acompanhamento dos fluxos operacionais, proporcionando visibilidade sobre o andamento das demandas, o desempenho das áreas e os pontos críticos da operação. Por meio de indicadores gerenciais e análises baseadas em Inteligência Artificial, a plataforma apoia a priorização de atividades, a alocação de recursos e a tomada de decisão orientada por dados.
 
-<img width="1485" height="812" alt="image" src="https://github.com/user-attachments/assets/e246d1b6-7156-43a5-af69-d18c93b6eaf6" />
-
+<img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/ba63ec4f-4138-4773-bea3-e9267979e84b" />
 
 ## ⚙️ Funcionalidades
 
-| Módulo | O que oferece |
+| Módulo | Descrição |
 |---|---|
-| **📈 Dashboard Executivo** | Demandas em fluxo, processos retidos, produtividade, aderência ao SLA e tempo médio de conclusão |
-| **🕒 Linha do Tempo** | Acompanhamento de cada processo entre as áreas, com destaque para o ponto de retenção |
-| **🏢 Painel de Setores** | Visão da carga de trabalho por departamento e das áreas acima da capacidade |
-| **📋 Relatório de Impacto** | Evolução da eficiência, das horas extras e do desenvolvimento dos times |
+| **📈 Dashboard Executivo** | Monitoramento de indicadores operacionais, incluindo volume de demandas, processos retidos, produtividade, aderência ao SLA e tempo médio de conclusão. |
+| **🕒 Linha do Tempo** | Rastreabilidade dos processos ao longo das etapas e áreas envolvidas, com identificação dos pontos de retenção e histórico de movimentações. |
+| **🏢 Painel de Setores** | Análise da distribuição da carga operacional por departamento, identificação de sobrecarga e avaliação da capacidade das equipes. |
+| **📋 Relatório de Impacto** | Acompanhamento da evolução da eficiência operacional, horas extras e desenvolvimento das equipes. |
 
-**🧠 Insights de IA:** painel com análises automáticas sobre gargalos e carga de trabalho.
+**🧠 Inteligência Artificial:** geração de insights e análises automatizadas para identificação de gargalos, avaliação da carga operacional e apoio à gestão de processos.
 
-Recursos de apoio: abertura de novos fluxos, filtros por criticidade, setor e tempo de atraso, busca global e notificações de gargalos.
+**Recursos complementares:** abertura e classificação de demandas, filtros por criticidade, departamento e tempo de atraso, busca integrada e notificações de pontos críticos.
 
-## 🔄 Como funciona
+## 🔄 Fluxo operacional
 
-1. **Registro:** a demanda entra na plataforma como um novo fluxo.
-2. **Acompanhamento:** cada passagem entre áreas aparece na linha do tempo.
-3. **Identificação:** processos parados são sinalizados como gargalos.
-4. **Análise:** indicadores e carga por setor mostram onde agir.
-5. **Decisão:** a gestão prioriza demandas e redistribui o trabalho.
+1. **Registro da demanda:** formalização e classificação do processo conforme área responsável, prioridade e prazo.
+2. **Monitoramento:** acompanhamento das etapas e movimentações entre departamentos, com rastreabilidade do fluxo.
+3. **Identificação de gargalos:** sinalização de processos retidos e análise dos tempos de espera.
+4. **Análise operacional:** avaliação de indicadores de desempenho, produtividade e distribuição da carga de trabalho.
+5. **Tomada de decisão:** priorização de demandas, direcionamento de ações corretivas e redistribuição de recursos conforme a capacidade operacional.
 
 ## 🗄️ Modelo de dados
-<img width="1568" height="760" alt="image" src="https://github.com/user-attachments/assets/3bae87e8-076d-47c2-85cf-3e365c0d20de" />
 
+Estrutura de dados responsável pela organização e integração das informações operacionais, permitindo o acompanhamento dos processos, a consolidação de indicadores e a geração de análises gerenciais.
+
+<img width="1568" height="760" alt="image" src="https://github.com/user-attachments/assets/3bae87e8-076d-47c2-85cf-3e365c0d20de" />
