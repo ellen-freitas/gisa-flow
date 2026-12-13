@@ -1,4 +1,5 @@
-# 🤖 GisaFlow
+<h1 align="center"> GisaFlow | IA · Gestão de Processos</h1>
+
 
 **Plataforma web baseada em Inteligência Artificial para gestão de processos, monitoramento da eficiência operacional e identificação de gargalos.**
 
