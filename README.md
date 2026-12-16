@@ -9,6 +9,8 @@ Em ambientes corporativos com múltiplas áreas e etapas operacionais, o fluxo d
 
 O GisaFlow centraliza a gestão e o acompanhamento dos fluxos operacionais, proporcionando visibilidade sobre o andamento das demandas, o desempenho das áreas e os pontos críticos da operação. Por meio de indicadores gerenciais e análises baseadas em Inteligência Artificial, a plataforma apoia a priorização de atividades, a alocação de recursos e a tomada de decisão orientada por dados.
 
+🔗 **[Acesse a Plataforma](https://gisa-flow.lovable.app/)**
+
 <img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/ba63ec4f-4138-4773-bea3-e9267979e84b" />
 
 ## ⚙️ Funcionalidades
